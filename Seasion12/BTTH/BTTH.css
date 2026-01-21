@@ -1,0 +1,328 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F4F7FC;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 64px;
+    background-color: #0B5FD9;
+}
+
+header .logo{
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.search_bar{
+    height: 32px;
+    width: 470px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3D85ED;
+}
+input{
+    background-color: #3D85ED;
+    border: none;
+    outline: none;
+}
+
+input:focus{
+    color: white;
+    caret-color: white;
+}
+
+header a{
+    text-decoration: none;
+    color: white;
+    padding: 18px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+.welcome{
+    width: 1130px;
+    height: 110px;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    flex-wrap: wrap;
+}
+
+.khoahoc{
+    width: 1130px;
+    margin: 35px;
+    display: flex;
+}
+.khoahoc h2{
+    color: #0d6efd;
+}
+
+.grid{
+    width: 1130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.bodycard{
+    width: 100%;
+    height: 290px;
+    background-color: white;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+.bodycard:hover{
+transform: translateY(-10px);
+}
+
+.bodycard img{
+    width: 100%;
+    height: 160px;
+    border-top-left-radius:  20px; 
+    border-top-right-radius: 20px;
+}
+.cardbody{
+    width: 100%;
+    height: 130px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 10px;
+}
+
+.button{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: 30px;
+}
+button{
+    width: 361px;
+    height: 30px;
+    margin-right: 20px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background-color: #0B5FD9;
+    color: white;
+    cursor: pointer;
+}
+
+.grid1{
+    width: 1130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.bodycard1{
+    width: 537px;
+    height: 290px;
+    background-color: white;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+.bodycard1:hover{
+transform: translateY(-10px);
+}
+.bodycard1 img{
+    width: 537px;
+    height: 160px;
+    border-top-left-radius:  20px; 
+    border-top-right-radius: 20px;
+}
+.cardbody1{
+    width: 537px;
+    height: 130px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 10px;
+}
+
+.button1{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.but{
+    width: 525px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background-color: #0B5FD9;
+    color: white;
+    cursor: pointer;
+}
+
+.gach{
+    display: none;
+}
+
+@media (max-width: 768px) {
+    header {
+    height: 56px;
+    padding: 0 16px;
+    justify-content: space-between;
+  }
+
+  nav,
+  .search_bar {
+    display: none;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .gach {
+    display: block;
+    color: white;
+    font-size: 24px;
+  }
+  .welcome {
+    width: 92%;
+    padding: 18px 16px;
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .welcome h2 {
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .welcome p {
+    font-size: 14px;
+    opacity: 0.8;
+  }
+
+  
+  .khoahoc {
+    width: 92%;
+    margin: 20px 0 10px;
+  }
+
+  .khoahoc h2 {
+    font-size: 22px;
+    font-weight: 600;
+  }
+  .grid,
+  .grid1 {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .bodycard,
+  .bodycard1 {
+    width: 92%;
+    height: auto;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  }
+
+  .bodycard img,
+  .bodycard1 img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .cardbody,
+  .cardbody1 {
+    padding: 14px;
+    gap: 6px;
+  }
+
+  button,
+  .but {
+    width: 100%;
+    height: 38px;
+    font-size: 14px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .gach {
+    display: none;
+  }
+
+  nav {
+    display: block;
+  }
+
+  .search_bar {
+    display: flex;
+    width: 320px;
+  }
+  .welcome {
+    width: 95%;
+    height: auto;
+    padding: 20px 24px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .welcome h2 {
+    font-size: 22px;
+  }
+
+  .welcome p {
+    font-size: 14px;
+  }
+
+  .welcome progress {
+    width: 100%;
+    height: 10px;
+  }
+  .grid {
+    width: 95%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .bodycard {
+    width: 100%;
+    height: auto;
+  }
+
+  .bodycard img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  button {
+    width: 100%;
+  }
+}
